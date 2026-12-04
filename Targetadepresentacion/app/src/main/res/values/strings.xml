@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Tarjeta de presentacion</string>
+    <string name="card_name">Ángel Torres Velázquez</string>
+    <string name="card_role">Aero UI &amp; Android Developer</string>
+    <string name="card_handle">angvel</string>
+    <string name="card_email">angvel@gmail.com</string>
+</resources>
